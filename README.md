@@ -14,3 +14,6 @@ Den homofile kjæresten heter Jens
 "Jeg var på skolen, men så skjedde det noe veldig rart," svarte Odin 
 "Hva skjedde?" jens
 "jeg vet ikke det føltes som jeg var en furry" sier odin
+"Hvorfor var du en furry?" lurer Jens på
+"Det var som at, jeg elsker furries" svarte Odin
+"Men jeg er ikke furry" sa Jens
