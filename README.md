@@ -11,3 +11,4 @@ Plutselig hørte han noen banke på døra
 der stå den homofile kjærsten hans 
 Den homofile kjæresten heter Jens
 "HVOR VAR DU I GÅR KVELD!" spurte Jens
+"Jeg var på skolen, men så skjedde det noe veldig rart," svarte Odin 
