@@ -18,3 +18,5 @@ Den homofile kjæresten heter Jens
 "Det var som at, jeg elsker furries" svarte Odin
 "Men jeg er ikke furry" sa Jens
 "Jeg er glad i deg uansett," svarte Odin med smil
+(De begynner og kline agresivt)
+SLUTT!
