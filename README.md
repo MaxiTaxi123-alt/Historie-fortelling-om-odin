@@ -8,3 +8,4 @@ Han hadde nettopp en våt drømtorp
 Han reiste seg seg opp fra senga
 Og det var som et fossefall
 Plutselig hørte han noen banke på døra
+der stå den homofile kjærsten hans
