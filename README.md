@@ -5,3 +5,5 @@ well well well well well well well well
 well well well well
 En morgen våknet Odin...
 Han hadde nettopp en våt drømtorp
+Han reiste seg seg opp fra senga
+Og det var som et fossefall
